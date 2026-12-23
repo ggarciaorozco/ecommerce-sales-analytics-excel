@@ -10,8 +10,10 @@ End-to-end Business Analytics workbook built in Microsoft Excel (`.xlsm`) as par
 - **Executive Dashboard (`05_Executive_Dashboard`):** 5 KPI cards, 4 linked charts, and a custom VBA macro button (`RefreshAllAnalytics`) for one-click refresh and timestamping.
 
 ## Preview
-![Executive Dashboard](screenshots/dashboard.png)
-![Statistical Analysis](screenshots/statistics.png)
+## Preview
+![Executive Dashboard](screenshots/05_Executive_Dashboard.png)
+![Statistical Analysis](screenshots/03_Statistical_Analysis.png)
+![VBA Macro](screenshots/vba_macro.png)
 
 ## Tech & Skills
 `Microsoft Excel` · `VBA Macros` · `Business Analytics` · `Data Cleaning` · `Statistical Analysis` · `Dashboarding`
